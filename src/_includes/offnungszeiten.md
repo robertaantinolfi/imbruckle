@@ -6,6 +6,11 @@ DE-ÖKO-006\
 **Öffnungszeiten**\
 <br>
 
+**Bitte beachten:**\
+Wir haben ab Heiligabend, 24.12.26 bis einschließlich 6.1.27 geschlossen.\
+Ab Donnerstag, 7.1.27 sind wir wieder für Sie da.\
+Am Freitag, 8.1.27 und Samstag, 9.1.27 backen wir auch wieder wie gewohnt.
+
 Dienstag bis Freitag\
 von 17:00 bis 19:00 Uhr
 
