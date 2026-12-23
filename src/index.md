@@ -10,7 +10,10 @@ Herzlich Willkommen im Brückle! Wir betreiben Weinbau bereits in der dritten Ge
 
 <br>
 
-**Aktuelles:**
+**Aktuelles:**\
+<br>
+
+**Wir wünschen Ihnen ein gesegnetes Weihnachtsfest, einen fröhlichen Jahresausklang und ein gesundes Neues Jahr!**
 
 <br>\
 **Unbedingt vormerken!!**\
